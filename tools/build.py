@@ -90,7 +90,7 @@ COMPANIES = [
          ask=("We’re looking for introductions to strengthen our chiller pipeline, and connections in Latin "
               "America’s food and beverage industry.")),
     dict(slug="pinto", name="Pinto Robotics", colors=("#C42020", "#2E2E2E", "#FBEAEA"),
-         linkedin="https://www.linkedin.com/company/pinto-robotics/posts/?feedView=all",
+         linkedin="https://www.linkedin.com/company/pinto-robotics/",
          about=("Restaurants in the US spend $5 billion every year manually packing sauce cups. At Pinto, we "
                 "created PODS, a countertop device that automates the entire process by dispensing, filling, and "
                 "sealing sauce cups, saving restaurants up to 80% off their prep time. We’re currently in our pilot "
