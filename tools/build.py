@@ -30,7 +30,7 @@ COMPANIES = [
          team=[("Samhita Karnati", "CEO")],
          ask=False),  # no ask: the How You Can Help section is left off
     dict(slug="2daloop", name="2DaLoop", colors=("#2E4A9A", "#0B0B3D", "#E9EDF8"),
-         linkedin="https://www.linkedin.com/company/2daloop/posts/?feedView=all",
+         linkedin="https://www.linkedin.com/company/2daloop/",
          about=("U.S. retailers lose an average of $1 million in revenue per store due to mistakes and outright "
                 "fraud at self-checkout—all because they rely on barcodes as the sole product identifier. While "
                 "legacy loss-prevention solutions track the shopper, 2DaLoop’s visual AI compares the actual "
