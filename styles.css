@@ -1,4 +1,4 @@
-/* Techstars Future of Food — Demo Day */
+/* Techstars Future of Food — Demo Day Showcase */
 :root {
   --ink: #0e1116;
   --ink-2: #353b45;
@@ -243,6 +243,20 @@ a { color: inherit; }
 }
 .what-card p { margin: 0; font-size: clamp(18px, 2vw, 22px); line-height: 1.6; color: var(--ink); }
 
+/* Small line under a section heading, e.g. "Find us at Demo Day Showcase" */
+.block h2:has(+ .block-sub) { margin-bottom: 6px; }
+.block-sub { margin: 0 0 18px 18px; font-size: 15px; font-weight: 500; color: var(--muted); }
+
+/* "How You Can Help": a softer callout in the company's tint, with a brand-color edge */
+.ask-card {
+  background: var(--brand-soft);
+  border-left: 6px solid var(--brand);
+  border-radius: 0 18px 18px 0;
+  padding: clamp(18px, 3vw, 26px) clamp(20px, 3.5vw, 32px);
+}
+.ask-card p { margin: 0; font-size: clamp(18px, 2vw, 21px); line-height: 1.55; font-weight: 500; color: var(--brand-ink); }
+.ask-card p.placeholder { font-weight: 400; }
+
 .team { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
 .person {
   display: flex; align-items: center; gap: 14px;
@@ -314,7 +328,8 @@ a.btn-mail:hover { background: var(--brand-ink); color: #fff; }
   .logo-grid li { animation-delay: calc(.2s + var(--i, 0) * .05s); }
   .block.what { animation-delay: .12s; }
   .block.who { animation-delay: .2s; }
-  .block.connect { animation-delay: .28s; }
+  .block.ask { animation-delay: .26s; }
+  .block.connect { animation-delay: .32s; }
 }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
