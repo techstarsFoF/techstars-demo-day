@@ -100,7 +100,8 @@ COMPANIES = [
          team=[("Gustavo Castillo", "CEO"), ("Violet Gillespie", "CTO"), ("Hayden Clay", "Head of Ops")],
          ask="Intros to investors and restaurant operators."),
     dict(slug="oscar", name="Oscar AI", colors=("#1F3F72", "#152C52", "#E6EFF8"),
-         linkedin="https://www.linkedin.com/company/oscaraidata/"),
+         linkedin="https://www.linkedin.com/company/oscaraidata/",
+         team=[("Quratul-Ann Malik", "CEO"), ("Adam Kelemen", "Head of Growth")]),
 ]
 
 e = html.escape
