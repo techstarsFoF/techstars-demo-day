@@ -101,7 +101,13 @@ COMPANIES = [
          ask="Intros to investors and restaurant operators."),
     dict(slug="oscar", name="Oscar AI", colors=("#1F3F72", "#152C52", "#E6EFF8"),
          linkedin="https://www.linkedin.com/company/oscaraidata/",
-         team=[("Quratul-Ann Malik", "CEO"), ("Adam Kelemen", "Head of Growth")]),
+         about=("Oscar AI is the first AI-native operating system for quick-service restaurant owners. Multi-unit "
+                "operators juggle 5-25 point solutions and hundreds of daily reports. Oscar connects that data, from "
+                "POS to accounting, and tells every owner, operator and field team what to act on in real time. "
+                "Customers see a 5-7% lift in store-level profit across thousands of locations, including "
+                "franchisees of Burger King, Popeyes, Jimmy John’s, Sonic, Dunkin’ and many more."),
+         team=[("Quratul-Ann Malik", "CEO"), ("Adam Kelemen", "Head of Growth")],
+         ask=False),  # no ask: the How You Can Help section is left off
 ]
 
 e = html.escape
