@@ -283,9 +283,9 @@ a { color: inherit; }
 }
 .btn svg { width: 22px; height: 22px; flex: none; }
 .btn-li { background: var(--li); color: #fff; }
-.btn-mail { background: #fff; color: var(--brand-ink); border: 2px solid var(--brand-ink); }
+.btn-help { background: #fff; color: var(--brand-ink); border: 2px solid var(--brand-ink); }
 a.btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); }
-a.btn-mail:hover { background: var(--brand-ink); color: #fff; }
+a.btn-help:hover { background: var(--brand-ink); color: #fff; }
 
 /* Placeholder content (to be filled in) */
 .placeholder, .is-placeholder { color: #9ba1aa !important; font-style: italic; }

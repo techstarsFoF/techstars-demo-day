@@ -5,6 +5,7 @@ Edit company info in COMPANIES, then run from the project folder:
 """
 import html
 import os
+from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -14,6 +15,15 @@ EVENT = {
     "eyebrow": "Demo Day Showcase · December 2026",
     "headline": "Meet the companies",
     "intro": "Eight startups building the future of food. Tap a logo to meet the founders and learn what they’re working on.",
+}
+
+# Google Form for "I'd like to help". Responses go to the Sheet linked to the form.
+# url: the form's viewform address. company_entry: the number from "entry.NNN" in a pre-filled link
+# for the form's company question, so each company page opens the form with that company chosen.
+# While url is empty the button is left off every page.
+INTEREST_FORM = {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLScv8YI0UDhokZo1EUtNNruSLtksvUJROPzMU_mHKKIy98Q7Vg/viewform",
+    "company_entry": "611366011",
 }
 
 # Leave a field out (or empty) to show a placeholder on the page.
@@ -115,8 +125,9 @@ e = html.escape
 LINKEDIN_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 '
                 '2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 '
                 '2.5 4.77 5.75v5.6h-4v-4.96c0-1.18-.02-2.7-1.7-2.7-1.7 0-1.96 1.28-1.96 2.6v5.06h-4z"/></svg>')
-MAIL_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" '
-            'stroke-linecap="round" stroke-linejoin="round" d="M3 6.5h18v11H3zM3.5 7l8.5 6 8.5-6"/></svg>')
+HELP_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" '
+            'stroke-linecap="round" stroke-linejoin="round" d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 '
+            '4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>')
 ARROW = '<span class="arrow" aria-hidden="true">→</span>'
 
 
@@ -279,6 +290,13 @@ for i, c in enumerate(COMPANIES):
         btns.append(f'<a class="btn btn-li" href="{e(c["linkedin"])}" target="_blank" rel="noopener">{LINKEDIN_SVG}LinkedIn</a>')
     else:
         btns.append(f'<span class="btn btn-li is-placeholder" title="LinkedIn link coming soon">{LINKEDIN_SVG}LinkedIn</span>')
+    if INTEREST_FORM["url"]:
+        form_url = INTEREST_FORM["url"]
+        if INTEREST_FORM["company_entry"]:
+            form_url += f'?usp=pp_url&entry.{INTEREST_FORM["company_entry"]}={quote(c["name"])}'
+        btns.append(f'<a class="btn btn-help" href="{e(form_url)}" target="_blank" rel="noopener">'
+                    f'{HELP_SVG}I’d like to help</a>')
+    btn_html = "\n        ".join(btns)
 
     prev_c = COMPANIES[i - 1]
     next_c = COMPANIES[(i + 1) % len(COMPANIES)]
@@ -334,7 +352,7 @@ for i, c in enumerate(COMPANIES):
     <section class="block connect">
       <h2>Connect With Us</h2>
       <div class="btn-row">
-        {btns[0]}
+        {btn_html}
       </div>
     </section>
 
