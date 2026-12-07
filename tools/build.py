@@ -108,7 +108,7 @@ COMPANIES = [
                 "10s of thousands of locations. We are starting with sauce packing and building towards a future of "
                 "automated kitchen prep."),
          team=[("Gustavo Castillo", "CEO"), ("Violet Gillespie", "CTO"), ("Hayden Clay", "Head of Ops")],
-         ask="Intros to investors and restaurant operators."),
+         ask="Intros to restaurant operators."),
     dict(slug="oscar", name="Oscar AI", colors=("#1F3F72", "#152C52", "#E6EFF8"),
          linkedin="https://www.linkedin.com/company/oscaraidata/",
          about=("Oscar AI is the first AI-native operating system for quick-service restaurant owners. Multi-unit "
