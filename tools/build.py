@@ -96,7 +96,7 @@ COMPANIES = [
                 "distributor in Latin America. Our second product line, currently in development, is an additive "
                 "for industrial chillers in factories, buildings and data centers, where a single machine can use "
                 "$400K of electricity a year. We expect it to cut that by around 30%."),
-         team=[("Santiago Saenz Ariza", "CRO"), ("Isabel Pulido", "CEO"), ("Paola Sarmiento", "COO")],
+         team=[("Isabel Pulido", "CEO"), ("Santiago Saenz Ariza", "CRO"), ("Paola Sarmiento", "COO")],
          ask=("We’re looking for introductions to strengthen our chiller pipeline, and connections in Latin "
               "America’s food and beverage industry.")),
     dict(slug="pinto", name="Pinto Robotics", colors=("#C42020", "#2E2E2E", "#FBEAEA"),
@@ -260,7 +260,8 @@ for i, c in enumerate(COMPANIES):
     about = (f'<p>{e(c["about"])}</p>' if c.get("about") else
              f'<p class="placeholder">Add a 2–4 sentence description of what {name} does.</p>')
 
-    team = c.get("team") or []
+    # The CEO is always listed first; everyone else keeps the order given.
+    team = sorted(c.get("team") or [], key=lambda p: "CEO" not in p[1])
     if team:
         people = "\n".join(
             f"""      <li class="person">
