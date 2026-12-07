@@ -71,7 +71,7 @@ COMPANIES = [
                 "Alaska, with cities and greenhouses next."),
          team=[("Ishaan Kohli", "CEO"), ("Asmehar “Asi” Singh", "CTO"), ("Daanish Arora", "COO")],
          ask=("If you know a fruit packer, grocer or greenhouse operator with space sitting idle, I’d love an "
-              "introduction. We are also closing our seed round, with some allocation remaining.")),
+              "introduction.")),
     dict(slug="verde", name="VERDE Biomaterials", colors=("#1F4D25", "#122E17", "#E7F0E8"),
          linkedin="https://www.linkedin.com/company/verde-biomaterials/",
          about=("VERDE Biomaterials transforms agricultural residues into biodegradable ingredients that replace "
