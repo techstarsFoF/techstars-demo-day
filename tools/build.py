@@ -59,7 +59,7 @@ COMPANIES = [
                 "roughly 350 sensors. Greazly holds two U.S. patents, serves Intel in Israel, and recently signed "
                 "Phillips 66 as its first U.S. customer ahead of a planned U.S. office opening in early 2027."),
          team=[("Amir Schwartz", "CEO"), ("Aviv Kienen", "CTO"), ("Aviran Yaacov", "Advisor")],
-         ask=False),  # no ask: the How You Can Help section is left off
+         ask="Introductions to manufacturers."),
     dict(slug="skyacres", name="SkyAcres", colors=("#5E9443", "#355D22", "#EEF5E8"),
          linkedin="https://www.linkedin.com/company/skyacres-agrotechnologies-inc/",
          about=("SkyAcres builds Drop-In indoor farms for the cold storage rooms, packhouses, and barns farmers "
