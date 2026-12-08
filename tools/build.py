@@ -102,9 +102,9 @@ COMPANIES = [
     dict(slug="pinto", name="Pinto Robotics", colors=("#C42020", "#2E2E2E", "#FBEAEA"),
          linkedin="https://www.linkedin.com/company/pinto-robotics/",
          about=("Restaurants in the US spend $5 billion every year manually packing sauce cups. At Pinto, we "
-                "created PODS, a countertop device that automates the entire process by dispensing, filling, and "
+                "created PODS, a patented countertop device that automates the entire process by dispensing, filling, and "
                 "sealing sauce cups, saving restaurants up to 80% off their prep time. We’re currently in our pilot "
-                "phase with 13 active deployments across multiple national restaurant brands who combined have over "
+                "phase with 14 active deployments across multiple national restaurant brands who combined have over "
                 "10s of thousands of locations. We are starting with sauce packing and building towards a future of "
                 "automated kitchen prep."),
          team=[("Gustavo Castillo", "CEO"), ("Violet Gillespie", "CTO"), ("Hayden Clay", "Head of Ops")],
